@@ -121,7 +121,8 @@ signature, so treat it as an integrity check, not non-repudiation.
 
 ### Shareable receipts
 
-Flip a session public and it gets a `yoru.sh/s/<id>` page. Sharing is **opt-in
+Flip a session public and it gets a `/s/<id>` link, built from the
+`YORU_PUBLIC_URL` of your server. Sharing is **opt-in
 and off by default** — and before anything is exposed, a redaction pass runs
 over titles, content, tool inputs, and paths:
 

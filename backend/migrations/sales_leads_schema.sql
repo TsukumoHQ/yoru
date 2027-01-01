@@ -3,7 +3,7 @@
 --
 -- Privacy model: the form is unauthenticated public — the user may not even
 -- have a Yoru account yet. We capture the bare minimum (email + company + a
--- free-text message + plan of interest) and email sales@yoru.sh on every
+-- free-text message + plan of interest) and email hello@tsukumo.ch on every
 -- insert for immediate human follow-up. The row is the durable record.
 --
 -- RLS: no anon SELECT / UPDATE / DELETE. Service role only. The backend

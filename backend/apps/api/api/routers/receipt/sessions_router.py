@@ -36,7 +36,7 @@ from .scoring import compute_score
 
 # Public site that serves /s/<id>. The marketing app (marketing/) owns that
 # route — see PublicSessionPage. Override in test/stage via env.
-_PUBLIC_SITE_BASE = os.environ.get("YORU_PUBLIC_URL", "https://yoru.sh").rstrip("/")
+_PUBLIC_SITE_BASE = os.environ.get("YORU_PUBLIC_URL", "http://localhost:3000").rstrip("/")
 
 
 def _public_session_url(session_id: str) -> str:
