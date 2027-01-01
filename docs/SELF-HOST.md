@@ -472,4 +472,4 @@ Open an issue on `github.com/TsukumoHQ/yoru` for:
 - A feature you expected to be available that isn't
 - Anything in this guide that didn't match what you saw
 
-Or email `hello@tsukumo.ch` for general contact.
+Or email `hello@yoru.sh` for general contact.

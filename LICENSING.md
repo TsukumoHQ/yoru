@@ -42,7 +42,7 @@ Per-file SPDX headers aren't required but are welcomed for clarity:
 - **Self-hosting the server for your own team** (AGPL internal use): permitted; no network-service source-sharing obligation is triggered.
 - **Hosting yoru as a service for paying customers** (AGPL network use): you must share your server modifications with those users, or arrange a separate commercial license.
 - **Embedding yoru's CLI code in a proprietary CLI** (MIT): fine, subject to the same notice requirement.
-- **Embedding yoru's server code in a proprietary product**: not compatible with AGPL — talk to us about a commercial license at `hello@tsukumo.ch`.
+- **Embedding yoru's server code in a proprietary product**: not compatible with AGPL — talk to us about a commercial license at `hello@yoru.sh`.
 
 ## FAQ
 

@@ -3,7 +3,7 @@
 Unauthenticated: a prospect may not have a Yoru account yet. Protected by
 slowapi rate limit + honeypot field + minimal input validation. On accept,
 writes one row to public.sales_leads via the Supabase service role and
-fires a notification email to hello@tsukumo.ch via Resend.
+fires a notification email to sales@yoru.sh via Resend.
 
 Honeypot: the form renders an invisible `website_url` input. Bots fill
 every text field; humans (keyboard/mouse) skip the hidden one. If it's
@@ -25,7 +25,7 @@ from libs.log_manager.controller import LoggingController
 from libs.supabase.supabase import SupabaseManager
 from libs.datastore import get_data_store
 
-_SALES_EMAIL = os.environ.get("SALES_NOTIFY_EMAIL", "hello@tsukumo.ch")
+_SALES_EMAIL = os.environ.get("SALES_NOTIFY_EMAIL", "sales@yoru.sh")
 
 
 class ContactRequest(BaseModel):
@@ -113,7 +113,7 @@ class SalesContactRouter:
             self.logger.log_exception(exc, {"operation": "insert_sales_lead"})
             raise HTTPException(
                 status_code=status.HTTP_503_SERVICE_UNAVAILABLE,
-                detail="Couldn't record your message — please email hello@tsukumo.ch directly.",
+                detail="Couldn't record your message — please email sales@yoru.sh directly.",
             ) from exc
 
         # Fire-and-forget email so a Resend outage can't make the form look

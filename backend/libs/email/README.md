@@ -41,7 +41,7 @@ SMTP_FROM_NAME=YourApp
 
 # Template Context
 EMAIL_BRAND_NAME=Yoru
-EMAIL_SUPPORT_EMAIL=support@example.com
+EMAIL_SUPPORT_EMAIL=support@yoru.sh
 EMAIL_COMPANY_ADDRESS=123 Main St, City, Country
 
 # App URLs
